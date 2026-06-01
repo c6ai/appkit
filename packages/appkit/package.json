@@ -112,7 +112,7 @@
     "@walletconnect/universal-provider": "2.17.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "vitest": "2.0.5",
+    "vitest": "4.1.0",
     "vue": "3.x"
   },
   "author": "Reown <support@reown.com> (https://reown.com)",

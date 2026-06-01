@@ -52,7 +52,7 @@
   },
   "peerDependencies": {},
   "devDependencies": {
-    "vitest": "2.0.5",
+    "vitest": "4.1.0",
     "@vitest/coverage-v8": "2.0.5",
     "vue": "3.x"
   },
